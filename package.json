@@ -1,0 +1,25 @@
+{
+  "name": "queries",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm install && node ./scripts/init-claude.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sdk": "tsx sdk.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^1.0.48",
+    "@slack/web-api": "^7.9.3",
+    "@types/node": "^24.0.13",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "tsc": "^2.0.4",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
